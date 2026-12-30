@@ -10,6 +10,7 @@ Resuelvo máquinas de Hack The Box, monto mis propios labs y explico cómo llegu
 - **[Writeups](https://0x.matronix.click)**: cada máquina es una constelación y cada técnica, una estrella. Web propia, sin dependencias, en español e inglés.
 - **[Puerto Cero](https://0x.matronix.click/#/projects)**: simulador de hacking en primera persona, con una red inventada y exploits que se programan a mano. Godot y GDScript.
 - **[Descifrador](https://0x.matronix.click/#/projects)**: analiza los servicios de Puerto Cero y genera el exploit para el juego. C# y WPF.
+- **DarkSword-RCE**: laboratorio privado donde estudio [DarkSword](https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain), la cadena de exploits de iOS que documentó Google: de JavaScriptCore al escape del sandbox. El exploit original no es mío. JavaScript y Python.
 
 ### Lenguajes
 
@@ -32,6 +33,7 @@ I solve Hack The Box machines, build my own labs and explain how I got to each f
 - **[Writeups](https://0x.matronix.click)**: every machine is a constellation and every technique a star. My own site, no dependencies, in Spanish and English.
 - **[Puerto Cero](https://0x.matronix.click/#/projects)**: first-person hacking simulator with a made-up network and exploits you write by hand. Godot and GDScript, in Spanish.
 - **[Descifrador](https://0x.matronix.click/#/projects)**: analyses Puerto Cero's services and generates the exploit for the game. C# and WPF.
+- **DarkSword-RCE**: private lab where I study [DarkSword](https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain), the iOS exploit chain documented by Google: from JavaScriptCore to the sandbox escape. The original exploit isn't mine. JavaScript and Python.
 
 I use C# and Python, and I'm learning C++ and Rust.
 
