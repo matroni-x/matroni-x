@@ -18,7 +18,7 @@ Resuelvo máquinas de Hack The Box, monto mis propios labs y explico cómo llegu
 
 ### Dónde encontrarme
 
-[Web](https://0x.matronix.click) · [Hack The Box](https://app.hackthebox.com/users/731198)
+[Web](https://0x.matronix.click) · [Hack The Box](https://app.hackthebox.com/users/731198) · [matronix.sec@proton.me](mailto:matronix.sec@proton.me)
 
 <details>
 <summary><b>English</b></summary>
@@ -34,5 +34,7 @@ I solve Hack The Box machines, build my own labs and explain how I got to each f
 - **[Descifrador](https://0x.matronix.click/#/projects)**: analyses Puerto Cero's services and generates the exploit for the game. C# and WPF.
 
 I use C# and Python, and I'm learning C++ and Rust.
+
+Contact: [matronix.sec@proton.me](mailto:matronix.sec@proton.me)
 
 </details>
