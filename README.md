@@ -14,7 +14,7 @@ Resuelvo máquinas de Hack The Box, monto mis propios labs y explico cómo llegu
 
 ### Lenguajes
 
-- **Uso:** C# y Python
+- **Uso:** C#, Python y Go
 - **Aprendo:** C++ y Rust
 
 ### Dónde encontrarme
@@ -35,7 +35,7 @@ I solve Hack The Box machines, build my own labs and explain how I got to each f
 - **[Descifrador](https://0x.matronix.click/#/projects)**: analyses Puerto Cero's services and generates the exploit for the game. C# and WPF.
 - **DarkSword-RCE**: private lab where I study [DarkSword](https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain), the iOS exploit chain documented by Google: from JavaScriptCore to the sandbox escape. The original exploit isn't mine. JavaScript and Python.
 
-I use C# and Python, and I'm learning C++ and Rust.
+I use C#, Python and go, and I'm learning C++ and Rust.
 
 Contact: [matronix.sec@proton.me](mailto:matronix.sec@proton.me)
 
